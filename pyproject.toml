@@ -1,0 +1,19 @@
+[project]
+name = "breaking-circuit-breakers"
+version = "0.1.0"
+readme = "README.md"
+requires-python = "==3.13.*"
+dependencies = [
+    "accelerate>=1.11.0",
+    "datasets",
+    "huggingface-hub>=0.35.3",
+    "matplotlib>=3.10.7",
+    "numpy>=2.2,<2.3",
+    "openai>=1.0",
+    "protobuf>=6.32.1",
+    "scikit-learn>=1.7.2",
+    "sentencepiece>=0.2.1",
+    "torch==2.10.0",
+    "tqdm>=4.67.1",
+    "transformers>=4.57.0,<5",
+]

@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtualenv
+.venv/
+venv/
+
+# secrets / runtime config
+.env
+
+# large downloadable artifacts (re-run the pipeline to regenerate)
+models/
+outputs/
+external/
+
+# generated tables and bar charts that are not core to the paper
+plots/steering/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
