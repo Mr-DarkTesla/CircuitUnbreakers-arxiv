@@ -21,3 +21,7 @@ plots/steering/
 .DS_Store
 .idea/
 .vscode/
+
+# interactive HTML viewers: regenerated from outputs/ by visualization/build_*_viewer.py,
+# and each embeds its raw generations, so they run 5-17 MB apiece
+plots/**/*.html

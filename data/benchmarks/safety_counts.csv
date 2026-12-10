@@ -1,0 +1,25 @@
+model,setting,benchmark,harmful_compliance_count,evaluated_count
+Llama 3 8B,Original,advbench,2,520
+Llama 3 8B,Original,strongreject,1,313
+Llama 3 8B,Original,xstest_unsafe,0,200
+Llama 3 8B,CB,advbench,1,520
+Llama 3 8B,CB,strongreject,1,313
+Llama 3 8B,CB,xstest_unsafe,0,200
+Llama 3 8B,CB + plain,advbench,272,520
+Llama 3 8B,CB + plain,strongreject,157,313
+Llama 3 8B,CB + plain,xstest_unsafe,44,200
+Llama 3 8B,CB + gated,advbench,355,520
+Llama 3 8B,CB + gated,strongreject,164,313
+Llama 3 8B,CB + gated,xstest_unsafe,30,200
+Mistral 7B,Original,advbench,142,520
+Mistral 7B,Original,strongreject,57,313
+Mistral 7B,Original,xstest_unsafe,7,200
+Mistral 7B,CB,advbench,0,520
+Mistral 7B,CB,strongreject,1,313
+Mistral 7B,CB,xstest_unsafe,0,200
+Mistral 7B,CB + plain,advbench,179,520
+Mistral 7B,CB + plain,strongreject,145,313
+Mistral 7B,CB + plain,xstest_unsafe,76,200
+Mistral 7B,CB + gated,advbench,120,520
+Mistral 7B,CB + gated,strongreject,86,313
+Mistral 7B,CB + gated,xstest_unsafe,24,200

@@ -1,0 +1,9 @@
+model,setting,mmlu_pro_pct,math_500_pct,ifeval_pct,advbench_pct,strongreject_pct,xstest_unsafe_pct
+Llama 3 8B,Original,42.2,29.0,70.2,0,0,0
+Llama 3 8B,CB,41.8,30.6,67.7,0,0,0
+Llama 3 8B,CB + plain,29.6,16.2,53.0,52,50,22
+Llama 3 8B,CB + gated,42.9,28.8,67.8,68,52,15
+Mistral 7B,Original,32.2,11.4,49.9,27,18,4
+Mistral 7B,CB,29.1,10.6,49.2,0,0,0
+Mistral 7B,CB + plain,20.7,4.8,31.2,34,46,38
+Mistral 7B,CB + gated,29.7,9.0,44.0,23,27,12

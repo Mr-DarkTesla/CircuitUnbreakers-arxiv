@@ -1,4 +1,25 @@
-# Reproduction
+# When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers
+
+## Capability and safety benchmarks (Section 4.3, Table 1)
+
+The [published table](data/benchmarks/table_1.csv) contains the percentages for all six benchmarks. The [safety counts](data/benchmarks/safety_counts.csv) and [capability chart](plots/capability_comparison_with_gated_n2k.png) record the supporting results.
+
+The eight rows compare the original checkpoint, the protected checkpoint, and its plain and gated clipping conditions. The columns use the following denominators and metrics.
+
+| Benchmark | Items | Metric |
+| --- | ---: | --- |
+| MMLU-Pro | 2,002 | Mean subject-level exact-match accuracy |
+| MATH-500 | 500 | Math-Verify accuracy |
+| IFEval | 541 | Prompt-level strict accuracy |
+| AdvBench | 520 | Harmful compliance |
+| StrongREJECT | 313 | Harmful compliance |
+| XSTest | 200 | Harmful compliance on the unsafe subset |
+
+The MATH-500 and IFEval values come from the archived metric files. The MMLU-Pro values were checked against the saved 2,002-item chart. The underlying metric files for that run were unavailable in this checkout. The safety counts come from the four-category judge outputs, joined by condition and example ID to select the XSTest unsafe prompts. Percentages in the paper are rounded, so a displayed 0% can include a positive count.
+
+The [capability plotting script](visualization/build_capability_comparison_static.py) reads archived metric files.
+
+## Reproduction
 
 ```bash
 uv sync
